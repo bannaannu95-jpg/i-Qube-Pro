@@ -1,1 +1,118 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>i-Qube Pro Monitoring</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #101827;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  font-size: 27px;
+  font-weight: bold;
+  color: #36d399;
+}
+
+.subtitle {
+  color: #94a3b8;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 16px;
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 17px;
+}
+
+.value {
+  font-size: 34px;
+  font-weight: bold;
+  color: #36d399;
+}
+
+.status {
+  color: #fbbf24;
+}
+
+.info {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.bar {
+  height: 9px;
+  background: #475569;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+
+footer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>⚡ i-Qube Pro</header>
+<p class="subtitle">TVS iQube 3.5 kWh Monitoring</p>
+
+<div class="card">
+  <h3>🔋 Battery Level</h3>
+  <div class="value">--%</div>
+  <p class="info">Waiting for vehicle data</p>
+  <div class="bar"></div>
+</div>
+
+<div class="card">
+  <h3>📍 Live Location</h3>
+  <p class="status">GPS Not Connected</p>
+  <p class="info">Location data unavailable</p>
+</div>
+
+<div class="card">
+  <h3>🚦 Vehicle Status</h3>
+  <p class="status">Not Connected</p>
+  <p class="info">Waiting for connection</p>
+</div>
+
+<div class="card">
+  <h3>⚡ Performance</h3>
+  <p>Speed: -- km/h</p>
+  <p>Range: -- km</p>
+  <p class="info">Live data pending</p>
+</div>
+
+<div class="card">
+  <h3>⚠️ Faults / Errors</h3>
+  <p class="status">Diagnostic connection pending</p>
+</div>
+
+<footer>
+i-Qube Pro | Version 1.0<br>
+TVS Electric Scooter Companion
+</footer>
+
+</body>
+</html>
+
